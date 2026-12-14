@@ -382,3 +382,12 @@ pyrightconfig.json
 .idea
 /docs
 /doxygen-awesome-css
+.vscode/settings.json
+px4_ros2_cpp/.vscode/browse.vc.db
+px4_ros2_cpp/.vscode/browse.vc.db.lock
+px4_ros2_cpp/.vscode/c_cpp_properties.json
+px4_ros2_cpp/.vscode/settings.json
+swarm_mode/.vscode/c_cpp_properties.json
+swarm_mode/.vscode/settings.json
+swarm_mode/.vscode/browse.vc.db
+swarm_mode/.vscode/browse.vc.db.lock

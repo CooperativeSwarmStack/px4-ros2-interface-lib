@@ -1,3 +1,25 @@
 {
-    "editor.formatOnSave": false
+    "editor.formatOnSave": false,
+    "ROS2.distro": "humble",
+    "cmake.sourceDirectory": "/home/spectral_10/swarm_ws/src/px4-ros2-interface-lib/px4_ros2_cpp",
+    "python.autoComplete.extraPaths": [
+        "/home/spectral_10/swarm_ws/build/swarm_guidance",
+        "/home/spectral_10/swarm_ws/install/swarm_guidance/lib/python3.10/site-packages",
+        "/home/spectral_10/swarm_ws/install/swarm_interfaces/local/lib/python3.10/dist-packages",
+        "/home/spectral_10/swarm_ws/install/px4_msgs/local/lib/python3.10/dist-packages",
+        "/home/spectral_10/swarm_ws/build/formation_controller",
+        "/home/spectral_10/swarm_ws/install/formation_controller/lib/python3.10/site-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/spectral_10/swarm_ws/build/swarm_guidance",
+        "/home/spectral_10/swarm_ws/install/swarm_guidance/lib/python3.10/site-packages",
+        "/home/spectral_10/swarm_ws/install/swarm_interfaces/local/lib/python3.10/dist-packages",
+        "/home/spectral_10/swarm_ws/install/px4_msgs/local/lib/python3.10/dist-packages",
+        "/home/spectral_10/swarm_ws/build/formation_controller",
+        "/home/spectral_10/swarm_ws/install/formation_controller/lib/python3.10/site-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ]
 }
